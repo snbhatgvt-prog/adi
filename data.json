@@ -1,0 +1,67 @@
+{
+  "users": [
+    {
+      "id": "1c0e4e47-e4df-434d-b2ee-2c7ceb03ef2d",
+      "username": "aditya",
+      "email": "a@gmail.com",
+      "password": "456123",
+      "address": "kalgudi",
+      "skills": [
+        "Plumbing",
+        "Electrical Work",
+        "Car Repair",
+        "Home Cleaning",
+        "Photography"
+      ],
+      "photo": "aditya_1771230737.jpg",
+      "credits": 2,
+      "helps_given": 0,
+      "helps_received": 1,
+      "rating": 5.0,
+      "total_transactions": 0,
+      "created_at": "2026-02-16T14:02:17.255995",
+      "last_seen": 1771233293.9182022,
+      "language": "kn"
+    },
+    {
+      "id": "121f580d-56dd-446d-aa70-256db8b5898c",
+      "username": "aditya",
+      "email": "satyanarayan.gvt@gmail.com",
+      "password": "123456",
+      "address": ".njnukggggg",
+      "skills": [
+        "Electrical Work",
+        "Tutoring",
+        "Graphic Design",
+        "Yoga/Fitness",
+        "Writing/Editing"
+      ],
+      "photo": "aditya_1771232768.jpg",
+      "credits": 3,
+      "helps_given": 0,
+      "helps_received": 0,
+      "rating": 5.0,
+      "total_transactions": 0,
+      "created_at": "2026-02-16T14:36:08.192733",
+      "last_seen": 1771233311.9156532,
+      "language": "en"
+    }
+  ],
+  "requests": [
+    {
+      "id": "ebe39afb-fb35-4451-a2d9-68cedf06fbc0",
+      "title": "i want to make rice",
+      "description": "i want someone who knows how to make rice\n",
+      "category": "Cooking",
+      "created_by_id": "1c0e4e47-e4df-434d-b2ee-2c7ceb03ef2d",
+      "created_by": "aditya",
+      "created_by_photo": "aditya_1771230737.jpg",
+      "address": "kalgudi",
+      "status": "open",
+      "offers": [],
+      "completion_message": "",
+      "created_at": "2026-02-16T14:03:11.387332",
+      "skill_match": []
+    }
+  ]
+}
